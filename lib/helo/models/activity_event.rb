@@ -4,6 +4,7 @@ module Helo
   class ActivityEvent
     include Helo::Core::Model
 
+    api_attribute :event_id, :string, key: "eventId"
     api_attribute :message_id, :string, key: "messageId"
     api_attribute :channel_id, :string, key: "channelId"
     api_attribute :mail_type, :string, key: "mailType"

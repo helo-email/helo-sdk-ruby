@@ -25,6 +25,7 @@ end
 opts = {
   channel_id: "550e8400-e29b-41d4-a716-446655440000",
   message_id: "550e8400-e29b-41d4-a716-446655440000",
+  cursor: "example",
   after: 10,
   start_date: "2024-01-01T00:00:00Z",
   end_date: "2024-01-01T00:00:00Z",
@@ -56,6 +57,7 @@ end
 
 opts = {
   channel_id: "550e8400-e29b-41d4-a716-446655440000",
+  cursor: "example",
   after: 10,
   start_date: "2024-01-01T00:00:00Z",
   end_date: "2024-01-01T00:00:00Z",
