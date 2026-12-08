@@ -10,5 +10,6 @@ module Helo
     api_attribute :created_at, :datetime, key: "createdAt"
     api_attribute :updated_at, :datetime, key: "updatedAt"
     api_attribute :tracking, Helo::Core::ModelType.new("Helo::ChannelTracking"), key: "tracking"
+    api_attribute :unsubscribe_mode, :string, key: "unsubscribeMode"
   end
 end

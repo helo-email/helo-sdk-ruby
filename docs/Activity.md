@@ -2,7 +2,7 @@
 
 | Method | HTTP request | Description |
 | ------ | ------------ | ----------- |
-| [**list_events**](Activity.md#list_events) | **GET** /activity/events | List activity events |
+| [**list_events**](Activity.md#list_events) | **GET** /activity/events | List events |
 | [**list_messages**](Activity.md#list_messages) | **GET** /activity/messages | List messages |
 | [**retrieve_message**](Activity.md#retrieve_message) | **GET** /activity/messages/{id} | Retrieve message details |
 
@@ -11,7 +11,7 @@
 
 > <PaginatedEventsResponse> list_events(opts)
 
-List activity events
+List events
 
 Retrieves activity events for messages, including delivery status, opens, clicks, bounces, unsubscribes and complaints.
 
