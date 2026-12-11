@@ -83,7 +83,7 @@ end
 send_broadcast_request = Helo::SendBroadcastRequest.new(
   from: { email: "test@example.com", name: "test-name" },
   reply_to: [{ email: "test@example.com", name: "test-name" }],
-  template: { subject: "Hello, {{name}}", html: "<html><body><h1>Hi {{name}}.</h1><p>This is a broadcast, delivered with <3 by Helo.</p></body></html>", text: "Hi {{name}}. This is a broadcast, delivered with <3 by Helo.", inline_styles: true, data: {} },
+  template: { subject: "Hello, {{name}}", html: "<html><body><h1>Hi {{name}}.</h1><p>This is a broadcast, delivered with <3 by Helo.</p></body></html>", text: "Hi {{name}}. This is a broadcast, delivered with <3 by Helo.", inline_styles: true, data: {}, mode: Helo::TemplateMode::LIQUID },
   tracking: { opens: true, links: true },
   attachments: [{ content: "SGVsbG8gd29ybGQ=", content_id: "test-contentId", content_type: "test-contentType", file_name: "test-fileName", disposition: Helo::AttachmentDisposition::ATTACHMENT }],
   tags: ["example1", "example2"],
